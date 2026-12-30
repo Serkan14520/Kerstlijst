@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.Logging;
 
-namespace Kerstlijst
+namespace Kerstlijst.Presentatie
 {
     public static class MauiProgram
     {

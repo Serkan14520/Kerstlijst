@@ -70,4 +70,18 @@
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.0" />
 	</ItemGroup>
 
+	<ItemGroup>
+	  <Folder Include="Appliecatie\DTO%27S\" />
+	  <Folder Include="Appliecatie\Interfaces\" />
+	  <Folder Include="Appliecatie\Services\" />
+	  <Folder Include="Domain\Entitties\" />
+	  <Folder Include="Domain\Enums\" />
+	  <Folder Include="Domain\Domain Events\" />
+	  <Folder Include="Domain\Services\" />
+	  <Folder Include="Domain\Value Objects\" />
+	  <Folder Include="Infrastructuur\Databank\" />
+	  <Folder Include="Infrastructuur\Repositories\" />
+	  <Folder Include="Presentatie\ViewModels\" />
+	</ItemGroup>
+
 </Project>
