@@ -74,7 +74,6 @@
 	  <Folder Include="Appliecatie\DTO%27S\" />
 	  <Folder Include="Appliecatie\Interfaces\" />
 	  <Folder Include="Appliecatie\Services\" />
-	  <Folder Include="Domain\Entitties\" />
 	  <Folder Include="Domain\Enums\" />
 	  <Folder Include="Domain\Domain Events\" />
 	  <Folder Include="Domain\Services\" />
