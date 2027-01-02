@@ -7,12 +7,12 @@ namespace Kerstlijst.Appliecatie.Interfaces
     public interface IGiftService
     {
 
-        public GiftDTO GetGiftById(int id);
-        public List<GiftDTO> GetAllGifts();
+        public Task<GiftDTO> GetGiftByIdAsync(int id);
+        public Task<List<GiftDTO>> GetAllGiftsAsync();
 
-        public GiftDTO CreateGift(GiftDTO giftDTO);
+        public Task<GiftDTO> CreateGiftAsync(GiftDTO giftDTO);
 
-        public GiftDTO UpdateGift(int id, GiftDTO giftDTO);
+        public Task<GiftDTO> UpdateGiftAsync(int id, GiftDTO giftDTO);
 
 
     }

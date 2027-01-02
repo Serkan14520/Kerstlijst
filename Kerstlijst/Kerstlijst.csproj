@@ -66,15 +66,23 @@
 	</ItemGroup>
 
 	<ItemGroup>
+	  <AndroidResource Remove="Domain\Services\**" />
+	  <Compile Remove="Domain\Services\**" />
+	  <EmbeddedResource Remove="Domain\Services\**" />
+	  <MauiCss Remove="Domain\Services\**" />
+	  <MauiXaml Remove="Domain\Services\**" />
+	  <None Remove="Domain\Services\**" />
+	</ItemGroup>
+
+	<ItemGroup>
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.0" />
 	</ItemGroup>
 
 	<ItemGroup>
-	  <Folder Include="Appliecatie\Services\" />
 	  <Folder Include="Domain\Enums\" />
 	  <Folder Include="Domain\Domain Events\" />
-	  <Folder Include="Domain\Services\" />
+	  <Folder Include="Domain\Interfaces\" />
 	  <Folder Include="Domain\Value Objects\" />
 	  <Folder Include="Presentatie\ViewModels\" />
 	</ItemGroup>

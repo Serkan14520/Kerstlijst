@@ -2,7 +2,6 @@
 using System.Collections.Generic;
 using System.Text;
 using Kerstlijst.Domain.Entities;
-
 namespace Kerstlijst.Appliecatie.Interfaces
 {
     public interface IPersoonRepository

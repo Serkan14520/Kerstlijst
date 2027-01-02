@@ -7,12 +7,12 @@ namespace Kerstlijst.Appliecatie.Interfaces
     public interface IPersonService
     {
 
-        public PersonDTO GetPersonById(int id);
-        public List<PersonDTO> GetAllPersons();
+        public Task<PersonDTO> GetPersonById(int id);
+        public Task<List<PersonDTO>> GetAllPersons();
 
-        public PersonDTO CreatePerson(PersonDTO personDTO);
+        public Task<PersonDTO> CreatePerson(PersonDTO personDTO);
 
-        public PersonDTO UpdatePerson(int id, PersonDTO personDTO);
+        public Task<PersonDTO> UpdatePerson(int id, PersonDTO personDTO);
 
     }
 }
