@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Kerstlijst.Domain.Entities
 {
-    public class Persoon
+    public class Person
     {
 
         public int Id { get; set; }

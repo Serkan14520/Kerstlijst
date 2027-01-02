@@ -5,7 +5,7 @@ using Kerstlijst.Domain.Entities;
 
 namespace Kerstlijst.Appliecatie.Interfaces
 {
-    public interface IGeschenkRepository
+    public interface IGiftRepository
     {
 
         public Task<IEnumerable<Gift>> GetAllGiftsAsync();
